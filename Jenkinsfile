@@ -25,7 +25,7 @@ stage("Build and tag docker image")
 {
 steps
 {
-bat "docker built -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
+bat "docker build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} ."
 }
 }
 
