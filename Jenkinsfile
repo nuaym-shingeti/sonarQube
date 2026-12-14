@@ -41,7 +41,7 @@ bat "docker push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
 
 post{
 success{
-echo "Pipeline succeeded ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER is available locally"
+echo "Pipeline succeeded ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} is available locally"
 }
 }
 }
