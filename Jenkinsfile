@@ -17,7 +17,7 @@ checkout scm
 stage("Build and test application")
 {
 steps{
-bat "'C:\\Users\\Nuaym Shingeti\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'"
+bat '"C:\\Users\\Nuaym Shingeti\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"'
 }
 }
 
